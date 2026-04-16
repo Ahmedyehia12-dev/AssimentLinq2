@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AssimentLinq2", "AssimentLinq2\AssimentLinq2.csproj", "{F84B4E1F-9AA9-429E-BE57-F8182727E828}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F84B4E1F-9AA9-429E-BE57-F8182727E828}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F84B4E1F-9AA9-429E-BE57-F8182727E828}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F84B4E1F-9AA9-429E-BE57-F8182727E828}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F84B4E1F-9AA9-429E-BE57-F8182727E828}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7037EF61-DD2D-43DB-B47E-68B4173F8E14}
+	EndGlobalSection
+EndGlobal
